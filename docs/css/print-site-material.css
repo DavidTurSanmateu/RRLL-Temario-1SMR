@@ -15,13 +15,30 @@ https://github.com/squidfunk/mkdocs-material */
 }
 
 @media print {
-    #print-site-page td {
-        word-wrap: break-word;
+    @page {
+        size: A4;
+        margin: 25mm 20mm 20mm 20mm;
+
+        @top-center {
+            content: "";
+            width: 100%;
+            /*height: 12mm;*/
+            background-image: url("../img/logo.png");
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size: 170mm auto;
+        }
     }
 
+    html,
     body {
         text-align: justify;
         font-size: 10pt;
+        margin: 0 !important;
+        padding: 0 !important;
     }
 
+    #pdf-header {
+        display: none !important;
+    }
 }
