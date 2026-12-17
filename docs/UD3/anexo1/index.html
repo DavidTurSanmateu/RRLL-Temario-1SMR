@@ -2777,6 +2777,199 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tema 5. Dispositivos específicos de la red local
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tema 5. Dispositivos específicos de la red local
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_1" id="__nav_6_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contenidos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contenidos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/1-acceso-remoto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. El acceso remoto a la red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/2-repetidores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Repetidores y concentradores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/3-puentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Puentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -2828,11 +3021,11 @@
 <p class="admonition-title">Ejemplos: cálculo de la dirección de red</p>
 <p>Consideremos la dirección IPv4 <code>193.128.214.254/24</code>. Su máscara de subred es <code>255.255.255.0</code>.</p>
 <p>Para obtener la dirección de red, convertimos la dirección IP y la máscara a binario y aplicamos la operación lógica AND bit a bit. Esta operación devuelve <code>1</code> únicamente cuando ambos bits tienen valor <code>1</code>; en cualquier otro caso, devuelve <code>0</code>.</p>
-<div class="highlight"><pre><span></span><code>Dirección IP:  11000001.10000000.11010110.11111110
-Máscara:       11111111.11111111.11111111.00000000
-               -----------------------------------
-Dirección red: 11000001.10000000.11010110.00000000
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1">Dirección IP:  11000001.10000000.11010110.11111110
+</span><span id="__span-0-2">Máscara:       11111111.11111111.11111111.00000000
+</span><span id="__span-0-3">               -----------------------------------
+</span><span id="__span-0-4">Dirección red: 11000001.10000000.11010110.00000000
+</span></code></pre></div>
 <p>En los tres primeros octetos, todos los bits de la máscara son <code>1</code>, por lo que los bits correspondientes de la dirección IP se conservan. En el último octeto, todos los bits de la máscara son <code>0</code>, por lo que el resultado es <code>0</code> en todas las posiciones.</p>
 <p>Para obtener la dirección de red en decimal, convertimos el resultado binario:</p>
 <ul>
@@ -2845,11 +3038,11 @@ Dirección red: 11000001.10000000.11010110.00000000
 <hr />
 <p>Consideremos la dirección IPv4 <code>193.128.214.130/26</code>. Su máscara de subred es <code>255.255.255.192</code>.</p>
 <p>Para obtener la dirección de red, convertimos la dirección IP y la máscara a binario y aplicamos la operación lógica AND bit a bit. Esta operación devuelve <code>1</code> únicamente cuando ambos bits tienen valor <code>1</code>; en cualquier otro caso, devuelve <code>0</code>.</p>
-<div class="highlight"><pre><span></span><code>Dirección IP:  11000001.10000000.11010110.10000010
-Máscara:       11111111.11111111.11111111.11000000
-               -----------------------------------
-Dirección red: 11000001.10000000.11010110.10000000
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1">Dirección IP:  11000001.10000000.11010110.10000010
+</span><span id="__span-1-2">Máscara:       11111111.11111111.11111111.11000000
+</span><span id="__span-1-3">               -----------------------------------
+</span><span id="__span-1-4">Dirección red: 11000001.10000000.11010110.10000000
+</span></code></pre></div>
 <p>En los tres primeros octetos, todos los bits de la máscara son <code>1</code>, por lo que los bits correspondientes de la dirección IP se conservan. En el último octeto, los dos primeros bits de la máscara también son <code>1</code>, por lo que se conservan los dos primeros bits de la dirección IP. Los seis bits restantes de la máscara son <code>0</code>, por lo que los seis bits correspondientes del resultado también son <code>0</code>.</p>
 <p>Para obtener la dirección de red en decimal, convertimos el resultado binario:</p>
 <ul>
@@ -2865,16 +3058,16 @@ Dirección red: 11000001.10000000.11010110.10000000
 <p class="admonition-title">Ejemplos: cálculo de la dirección de difusión</p>
 <p>Consideremos la subred <code>193.128.214.0/24</code>. Su máscara es <code>255.255.255.0</code>, por lo que los primeros 24 bits corresponden a la red y los 8 restantes a los hosts.</p>
 <p>Para calcular la dirección de difusión, conservamos los bits de red y ponemos a <code>1</code> los ocho bits de host:</p>
-<div class="highlight"><pre><span></span><code>Dirección de red:    11000001.10000000.11010110.00000000
-Dirección difusión:  11000001.10000000.11010110.11111111
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1">Dirección de red:    11000001.10000000.11010110.00000000
+</span><span id="__span-2-2">Dirección difusión:  11000001.10000000.11010110.11111111
+</span></code></pre></div>
 <p>El último octeto, <code>11111111</code>, equivale a 255 en decimal. Por tanto, la dirección de difusión es <code>193.128.214.255</code>.</p>
 <hr />
 <p>Consideremos ahora la subred <code>193.128.214.128/26</code>. Su máscara es <code>255.255.255.192</code>, por lo que los primeros 26 bits corresponden a la red y quedan 6 bits para los hosts.</p>
 <p>En este caso, conservamos los 26 bits de red y ponemos a <code>1</code> los seis bits restantes:</p>
-<div class="highlight"><pre><span></span><code>Dirección de red:    11000001.10000000.11010110.10000000
-Dirección difusión:  11000001.10000000.11010110.10111111
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1">Dirección de red:    11000001.10000000.11010110.10000000
+</span><span id="__span-3-2">Dirección difusión:  11000001.10000000.11010110.10111111
+</span></code></pre></div>
 <p>El último octeto, <code>10111111</code>, equivale a 191 en decimal. Por tanto, la dirección de difusión es <code>193.128.214.191</code>.</p>
 </div>
 <p>En las subredes IPv4 convencionales, la dirección de red y la dirección de difusión no se asignan a dispositivos como direcciones de host ordinarias. Así, en la subred <code>193.128.214.128/26</code>, el rango habitual de direcciones asignables es de <code>193.128.214.129</code> a <code>193.128.214.190</code>. Esta subred dispone de 64 direcciones en total, de las cuales 62 son utilizables habitualmente por hosts. En general, si una subred tiene h bits para hosts, dispone de 2<sup>h</sup> direcciones; en las subredes convencionales se restan dos para obtener el número habitual de direcciones asignables, una para la red y otra para la difusión. Existen excepciones, como los prefijos <code>/31</code> empleados en determinados enlaces punto a punto.</p>

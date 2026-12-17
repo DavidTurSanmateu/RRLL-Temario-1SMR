@@ -3043,6 +3043,199 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tema 5. Dispositivos específicos de la red local
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tema 5. Dispositivos específicos de la red local
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_1" id="__nav_6_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contenidos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contenidos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/1-acceso-remoto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. El acceso remoto a la red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/2-repetidores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Repetidores y concentradores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/3-puentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Puentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -3381,8 +3574,8 @@
 <h2 id="32-el-direccionamiento-de-red-en-tcpip">3.2. El direccionamiento de red en TCP/IP</h2>
 <p>Para que los dispositivos puedan comunicarse mediante IP es necesario disponer de un sistema de direccionamiento. En IPv4, cada interfaz de red utiliza una dirección de 32 bits, que normalmente se representa mediante cuatro números decimales separados por puntos. Cada uno de estos números puede tener un valor entre 0 y 255.</p>
 <p>Por ejemplo:</p>
-<div class="highlight"><pre><span></span><code>192.168.1.25
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1">192.168.1.25
+</span></code></pre></div>
 <p>Una dirección IPv4 no debe interpretarse simplemente como un identificador de un equipo. Una parte de sus bits identifica la <strong>red o subred</strong>, mientras que otra parte identifica el <strong>host</strong> dentro de esa red. La máscara de subred permite determinar dónde termina la parte correspondiente a la red y dónde comienza la correspondiente al host.</p>
 <h3 id="a-direccionamiento-basado-en-clases">A. Direccionamiento basado en clases</h3>
 <p>Históricamente, las direcciones IPv4 se dividían en diferentes <strong>clases de red</strong>: A, B, C, D y E. Las clases A, B y C se utilizaban para redes de diferentes tamaños, mientras que la clase D se destinaba a multidifusión y la clase E a usos experimentales o reservados.</p>
@@ -3472,8 +3665,8 @@
 <p>Una <strong>máscara de subred</strong> es una secuencia de 32 bits que permite determinar qué parte de una dirección IPv4 corresponde a la red y qué parte corresponde al host. Se utiliza junto con la dirección IP para determinar a qué subred pertenece un dispositivo y si otro dispositivo se encuentra en esa misma subred.</p>
 <p>En la máscara, los bits que corresponden a la red se representan mediante <code>1</code>, mientras que los bits correspondientes al host se representan mediante <code>0</code>.</p>
 <p>Por ejemplo, una máscara <code>/24</code> equivale a:</p>
-<div class="highlight"><pre><span></span><code>11111111.11111111.11111111.00000000
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1">11111111.11111111.11111111.00000000
+</span></code></pre></div>
 <pre class="pele"><code>---
 config:
   packet:
@@ -3486,8 +3679,8 @@ packet
 24-31: "HOST"</code></pre>
 <p>Su representación decimal es <code>255.255.255.0</code>. Esto significa que los primeros 24 bits identifican la subred y los 8 bits restantes permiten identificar los hosts dentro de ella.</p>
 <p>Si utilizamos una máscara <code>/26</code>, los primeros 26 bits identifican la subred y quedan 6 bits para los hosts:</p>
-<div class="highlight"><pre><span></span><code>11111111.11111111.11111111.11000000
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1">11111111.11111111.11111111.11000000
+</span></code></pre></div>
 <p>Su representación decimal es <code>255.255.255.192</code>. Los dos primeros bits del último octeto también se utilizan para identificar la subred, por lo que se pueden crear cuatro subredes a partir de una red <code>/24</code>. Cada una dispone de 64 direcciones en total, de las cuales 62 se pueden asignar normalmente a dispositivos.</p>
 <p>La notación <code>/24</code> o <code>/26</code>, denominada <strong>longitud del prefijo</strong>, indica precisamente cuántos bits consecutivos de la máscara tienen valor <code>1</code>.</p>
 <p><strong>¿Qué es una subred?</strong></p>
@@ -3524,8 +3717,8 @@ packet
 <p class="admonition-title">Por ejemplo</p>
 <p>Por ejemplo, partimos de la misma red del ejemplo anterior, <code>192.168.1.0/24</code>, que dispone de 256 direcciones en total. En una subred convencional, dos de ellas se reservan para identificar la red y la difusión, por lo que quedan 254 direcciones asignables a hosts.</p>
 <p>Si necesitamos dividirla en cuatro subredes iguales, podemos utilizar una máscara <code>/26</code>, equivalente a <code>255.255.255.192</code>:</p>
-<div class="highlight"><pre><span></span><code>11111111.11111111.11111111.11000000
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1">11111111.11111111.11111111.11000000
+</span></code></pre></div>
 <p>La nueva máscara utiliza dos bits adicionales para identificar las subredes. Con dos bits se pueden representar cuatro combinaciones diferentes: 00, 01, 10 y 11. Por tanto, se obtienen cuatro subredes, cada una con 64 direcciones totales y 62 direcciones asignables a hosts.</p>
 <p>Las cuatro subredes resultantes son:</p>
 <table>
@@ -3613,24 +3806,24 @@ packet
 <h3 id="a-utilidad-ping">A. Utilidad <code>ping</code></h3>
 <p><code>ping</code> permite comprobar la conectividad IP con otro dispositivo mediante mensajes ICMP. Envía solicitudes de eco y muestra las respuestas recibidas, así como el tiempo de ida y vuelta.</p>
 <p>Por ejemplo:</p>
-<div class="highlight"><pre><span></span><code>ping 192.168.1.1
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1">ping 192.168.1.1
+</span></code></pre></div>
 <p>Si el destino responde, <code>ping</code> permite comprobar que existe conectividad IP entre ambos dispositivos. También puede utilizarse con nombres de host para comprobar si la resolución de nombres funciona correctamente. Microsoft mantiene esta utilidad en las versiones actuales de Windows y la documenta expresamente como una herramienta principal para diagnosticar conectividad y resolución de nombres.</p>
 <h3 id="b-utilidades-arp-e-ip-neigh">B. Utilidades <code>arp</code> e <code>ip neigh</code></h3>
 <p>En IPv4, <code>arp</code> permite consultar y modificar la caché ARP, donde se almacenan asociaciones entre direcciones IPv4 y direcciones físicas de la red local. Por ejemplo, en Windows:</p>
-<div class="highlight"><pre><span></span><code>arp -a
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1">arp -a
+</span></code></pre></div>
 <p>muestra las entradas actuales de la caché ARP.</p>
 <p>En sistemas GNU/Linux modernos, la utilidad <code>ip</code> proporciona mecanismos para consultar esta información, por ejemplo mediante <code>ip neigh</code>. Por ello, aunque <code>arp</code> sigue siendo útil para comprender y diagnosticar IPv4, conviene conocer también las herramientas actuales de administración de red.</p>
 <h3 id="c-utilidades-de-configuracion-de-red">C. Utilidades de configuración de red</h3>
 <p>En Windows, <code>ipconfig</code> permite consultar la configuración TCP/IP de los adaptadores de red y realizar determinadas operaciones relacionadas con DHCP y DNS. Por ejemplo:</p>
-<div class="highlight"><pre><span></span><code>ipconfig
-ipconfig /all
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1">ipconfig
+</span><span id="__span-6-2">ipconfig /all
+</span></code></pre></div>
 <p>La opción <code>/all</code> proporciona información más detallada sobre los adaptadores, incluyendo direcciones IP, máscara de subred y puerta de enlace predeterminada.</p>
 <p>En GNU/Linux, la herramienta moderna para consultar y configurar interfaces, direcciones y otros parámetros de red es <code>ip</code>. Por ejemplo:</p>
-<div class="highlight"><pre><span></span><code>ip address
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1">ip address
+</span></code></pre></div>
 <p>permite consultar las direcciones configuradas en las interfaces de red.</p>
 <p>Las herramientas antiguas como <code>ifconfig</code> e <code>iwconfig</code> todavía pueden encontrarse en algunos sistemas o materiales didácticos, pero no deben presentarse como las herramientas principales de administración de red actuales.</p>
 <h3 id="d-utilidad-netstat-y-ss">D. Utilidad <code>netstat</code> y <code>ss</code></h3>
@@ -3640,24 +3833,24 @@ ipconfig /all
 <h3 id="e-utilidad-route-y-ip-route">E. Utilidad <code>route</code> y <code>ip route</code></h3>
 <p>La utilidad <code>route</code> permite consultar y modificar la tabla de enrutamiento IP del equipo. Esta tabla determina qué camino debe utilizar el sistema para enviar los paquetes hacia las diferentes redes.</p>
 <p>En Windows, por ejemplo:</p>
-<div class="highlight"><pre><span></span><code>route print
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1">route print
+</span></code></pre></div>
 <p>permite consultar la tabla de rutas. El comando <code>route</code> continúa disponible en las versiones actuales de Windows.</p>
 <p>En GNU/Linux, la herramienta habitual es:</p>
-<div class="highlight"><pre><span></span><code>ip route
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1">ip route
+</span></code></pre></div>
 <p>La consulta de la tabla de rutas resulta especialmente útil cuando un equipo puede comunicarse con algunos dispositivos de la red, pero no puede alcanzar otras redes.</p>
 <h3 id="f-utilidades-tracert-traceroute-y-tracepath">F. Utilidades <code>tracert</code>, <code>traceroute</code> y <code>tracepath</code></h3>
 <p>Estas herramientas permiten conocer los saltos que realiza un paquete desde el equipo de origen hasta un destino.</p>
 <p>En Windows se utiliza:</p>
-<div class="highlight"><pre><span></span><code>tracert destino
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1">tracert destino
+</span></code></pre></div>
 <p>mientras que en GNU/Linux pueden utilizarse herramientas como:</p>
-<div class="highlight"><pre><span></span><code>traceroute destino
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1">traceroute destino
+</span></code></pre></div>
 <p>o:</p>
-<div class="highlight"><pre><span></span><code>tracepath destino
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1">tracepath destino
+</span></code></pre></div>
 <p><code>tracert</code> utiliza valores crecientes del campo TTL para identificar los dispositivos intermedios de la ruta y mostrar los tiempos de respuesta correspondientes.</p>
 <p>Estas herramientas son especialmente útiles para localizar en qué punto de una ruta puede estar produciéndose un problema de conectividad o un aumento de la latencia.</p>
 <h3 id="g-utilidades-telnet-y-ssh">G. Utilidades <code>telnet</code> y <code>ssh</code></h3>

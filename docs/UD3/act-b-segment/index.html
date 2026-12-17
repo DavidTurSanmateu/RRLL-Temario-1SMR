@@ -2827,6 +2827,199 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tema 5. Dispositivos específicos de la red local
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Tema 5. Dispositivos específicos de la red local
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_1" id="__nav_6_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contenidos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Contenidos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/1-acceso-remoto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. El acceso remoto a la red
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/2-repetidores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Repetidores y concentradores
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../UD5/3-puentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Puentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -2894,23 +3087,23 @@
 </ul>
 <p><em>Paso 1. Identificación de la red original</em></p>
 <p>En primer lugar, se tendrá en cuenta la dirección de red de la red que se desea segmentar y su máscara de red.</p>
-<div class="highlight"><pre><span></span><code>DIRECCIÓN IP (68.130.24.33)
-01000100.10000010.00011000.00010001
-
-AND
-
-MÁSCARA DE RED
-11111111.11111111.11110000.00000000
-
-En decimal: 255.255.240.0
-
------------------------------------
-
-DIRECCIÓN DE RED
-01000100.10000010.00010000.00000000
-
-En decimal: 68.130.16.0
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1">DIRECCIÓN IP (68.130.24.33)
+</span><span id="__span-0-2">01000100.10000010.00011000.00010001
+</span><span id="__span-0-3">
+</span><span id="__span-0-4">AND
+</span><span id="__span-0-5">
+</span><span id="__span-0-6">MÁSCARA DE RED
+</span><span id="__span-0-7">11111111.11111111.11110000.00000000
+</span><span id="__span-0-8">
+</span><span id="__span-0-9">En decimal: 255.255.240.0
+</span><span id="__span-0-10">
+</span><span id="__span-0-11">-----------------------------------
+</span><span id="__span-0-12">
+</span><span id="__span-0-13">DIRECCIÓN DE RED
+</span><span id="__span-0-14">01000100.10000010.00010000.00000000
+</span><span id="__span-0-15">
+</span><span id="__span-0-16">En decimal: 68.130.16.0
+</span></code></pre></div>
 <p><em>Paso 2. Cálculo de los bits necesarios para las subredes</em></p>
 <p>Para construir cinco subredes, se necesitarán al menos tres bits, ya que con dos bits solo se pueden representar cuatro combinaciones diferentes.</p>
 <ul>
@@ -2921,11 +3114,11 @@ En decimal: 68.130.16.0
 <p>Como la red original tiene un prefijo <code>/20</code>, los primeros 20 bits deben mantenerse como parte de la red original. Para crear las subredes, se tomarán prestados 3 bits de la parte de máquina.</p>
 <p>El nuevo prefijo será: 20 + 3 = 23</p>
 <p>Por tanto, la máscara de subred será <code>/23</code>, equivalente a <code>255.255.254.0</code>.</p>
-<div class="highlight"><pre><span></span><code>MÁSCARA DE SUBRED
-11111111.11111111.11111110.00000000
-
-En decimal: 255.255.254.0
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1">MÁSCARA DE SUBRED
+</span><span id="__span-1-2">11111111.11111111.11111110.00000000
+</span><span id="__span-1-3">
+</span><span id="__span-1-4">En decimal: 255.255.254.0
+</span></code></pre></div>
 <p>La dirección IP quedará dividida en <strong>tres partes: la parte de red original, la parte de subred y la parte de máquina</strong>.</p>
 <p><em>Paso 3. Cálculo de las direcciones de subred</em></p>
 <p>Las cinco primeras combinaciones de los tres bits prestados permiten obtener las siguientes subredes:</p>
