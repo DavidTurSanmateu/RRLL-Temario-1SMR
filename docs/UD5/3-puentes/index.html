@@ -12,6 +12,8 @@
         <link rel="prev" href="../2-repetidores/">
       
       
+        <link rel="next" href="../ejA/">
+      
       
         
       
@@ -3033,6 +3035,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Actividades no evaluables
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Actividades no evaluables
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ejA/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    A. Conectar redes mediante Internet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -3145,18 +3230,20 @@
 </ol>
 <p>Para saber en qué segmento está cada equipo, el puente <strong>aprende</strong> las direcciones MAC por sí mismo: cada vez que recibe una trama, anota la MAC de origen y el puerto por el que ha llegado, y la guarda en una <strong>tabla de direcciones MAC</strong>.</p>
 <pre class="pele"><code>flowchart LR
-    subgraph S1[Segmento 1]
+    subgraph S1[Dominio de colisión]
+        H1((Hub 1))
         PC1[PC1&lt;br&gt;MAC 1]
         PC2[PC2&lt;br&gt;MAC 2]
+        H1 --- PC1
+        H1 --- PC2
     end
-    subgraph S2[Segmento 2]
+    subgraph S2[Dominio de colisión]
+        H2((Hub 2))
         PC3[PC3&lt;br&gt;MAC 3]
+        H2 --- PC3
     end
-    H1((Hub 1)) --- PC1
-    H1 --- PC2
     H1 -- Puerto 1 --- P{{Puente}}
-    P -- Puerto 2 --- H2((Hub 2))
-    H2 --- PC3
+    P -- Puerto 2 --- H2
 
     classDef nodos fill:#e2e2e2,stroke:#999999,color:#333333
     class PC1,PC2,PC3,H1,H2,P nodos</code></pre>
